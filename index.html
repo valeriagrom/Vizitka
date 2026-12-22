@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Валерия Громова — сайт-визитка</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%236b4a8e'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f1f0f8;--card:#fff;--ink:#2b2142;--accent:#6b4a8e;--sage:#cfe3d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Trebuchet MS",Verdana,sans-serif}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2.6rem,8vw,4.6rem)}
+h2{font-size:2rem;margin-bottom:20px}
+h3{font-size:1.25rem;margin-bottom:6px;color:var(--accent)}
+a{color:var(--accent)}
+img{display:block;max-width:100%}
+nav{position:sticky;top:0;z-index:2;background:var(--card);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;padding:14px}
+nav a{text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--accent);text-decoration:underline}
+section,footer{max-width:920px;margin:auto;padding:56px 20px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.photo{width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;margin:auto;border-radius:999px 999px 24px 24px;background:var(--sage);outline:2px solid var(--accent);outline-offset:10px;animation:breathe 8s ease-in-out infinite}
+@keyframes breathe{50%{outline-offset:18px}}
+@media(prefers-reduced-motion:reduce){.photo{animation:none}html{scroll-behavior:auto}}
+dl{margin-bottom:24px;border-top:1px solid #c9c2da}
+dl div{display:grid;grid-template-columns:220px 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid #c9c2da}
+dd{font-weight:700}
+#program{background:var(--card);border-radius:24px;padding-left:32px;padding-right:32px}
+#program h3{margin-top:20px}
+.info{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;background:var(--sage)}
+form{display:grid;gap:14px;max-width:520px}
+input,textarea,button{font:inherit;width:100%;padding:11px 14px;border:1px solid #b7aecb;border-radius:10px;margin-top:4px}
+button{background:var(--accent);color:#fff;border:0;cursor:pointer}
+#msg{min-height:1.6em}
+.links{margin-top:28px}
+footer{text-align:center;border-top:1px solid #c9c2da}
+.social{display:flex;justify-content:center;gap:18px;margin-bottom:14px}
+.social a{display:flex;align-items:center;gap:8px}
+@media(max-width:640px){.hero,.info,dl div{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#home">Главная</a>
+  <a href="#about">Обо мне</a>
+  <a href="#gallery">Галерея</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+
+<section id="home" class="hero">
+  <div>
+    <h1>Валерия Громова</h1>
+    <p>Студентка 1 курса. Слушаю музыку, медитирую, играю, готовлю и стараюсь каждый день узнавать что-то новое.</p>
+  </div>
+  <img class="photo" src="img/photo.jpg" alt="Валерия Громова">
+</section>
+
+<section id="about">
+  <h2>Обо мне</h2>
+  <dl>
+    <div><dt>ФИО</dt><dd>Громова Валерия</dd></div>
+    <div><dt>Университет</dt><dd>Санкт-Петербургский государственный университет аэрокосмического приборостроения (ГУАП)</dd></div>
+    <div><dt>Курс</dt><dd>1</dd></div>
+    <div><dt>Учебная группа</dt><dd>1635</dd></div>
+    <div><dt>Направление подготовки</dt><dd>24.03.02 «Системы управления движением и навигация»</dd></div>
+    <div><dt>Образовательная программа</dt><dd>«Приборы и системы ориентации, стабилизации и навигации»</dd></div>
+    <div><dt>Увлечения</dt><dd>Музыка, медитация, игры, готовка, фотография</dd></div>
+  </dl>
+  <p>Мне нравится, когда в жизни есть баланс: музыка задаёт настроение, медитация помогает собраться с мыслями, а на кухне я люблю пробовать новые рецепты.</p>
+</section>
+
+<section id="program">
+  <h2>Программа и мой выбор</h2>
+  <h3>Почему я выбрала это направление</h3>
+  <p>Мне стало интересно, как самолёт, корабль или спутник понимает, где он находится и куда движется. В этой программе соединяются математика, техника и программирование, поэтому она показалась мне и сложной, и по-настоящему полезной.</p>
+  <h3>Что изучают на программе</h3>
+  <p>Алгоритмы навигации и управления подвижными объектами, в том числе с использованием GPS и ГЛОНАСС, математические модели динамических систем, а также проектирование приборов ориентации и стабилизации.</p>
+  <h3>Формат обучения</h3>
+  <p>Бакалавриат, очная форма, 4 года.</p>
+</section>
+
+<section id="skills">
+  <div class="info">
+    <div>
+      <h3>Навыки и достижения</h3>
+      <p>Текущий стек: C++ и Python на базовом уровне. Ещё хорошо готовлю и отлично умею высыпаться.</p>
+    </div>
+    <div>
+      <h3>Мои планы</h3>
+      <p>Хочу успешно закончить учёбу, а потом устроиться на работу.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Моя галерея</h2>
+  <div class="gallery">
+    <img src="img/1.jpg" alt="У фонтана в саду" loading="lazy">
+    <img src="img/2.jpg" alt="Собор с золотыми куполами" loading="lazy" style="object-position:50% 20%">
+    <img src="img/3.jpg" alt="Многоэтажка зимним вечером" loading="lazy">
+    <img src="img/4.jpg" alt="Исаакиевский собор зимой" loading="lazy">
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Напиши мне</h2>
+  <form id="form" novalidate>
+    <label>Имя<input id="name" autocomplete="name"></label>
+    <label>Email<input id="email" type="email" autocomplete="email"></label>
+    <label>Сообщение<textarea id="text" rows="4"></textarea></label>
+    <button type="submit">Отправить письмо</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <p class="links">Почта: <a href="mailto:valeriagrom0408@gmail.com">valeriagrom0408@gmail.com</a></p>
+</section>
+
+<footer>
+  <div class="social">
+    <a href="https://vk.ru/valeriyapiwo67" target="_blank" rel="noopener">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#6b4a8e"/><text x="16" y="21" font-size="13" text-anchor="middle" fill="#fff">VK</text></svg>ВКонтакте</a>
+    <a href="mailto:valeriagrom0408@gmail.com">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#6b4a8e"/><path d="M7 10h18v12H7zM7 10l9 7 9-7" fill="none" stroke="#fff" stroke-width="2"/></svg>Почта</a>
+  </div>
+  <p>© 2026 Валерия Громова</p>
+</footer>
+
+<script>
+document.getElementById('form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const text = document.getElementById('text').value.trim();
+  const msg = document.getElementById('msg');
+  if (!name || !text) { msg.textContent = 'Заполните имя и сообщение.'; return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Проверьте email: нужен адрес вида name@mail.ru.'; return; }
+  msg.textContent = 'Сейчас откроется почтовая программа: нажмите в ней «Отправить».';
+  location.href = 'mailto:valeriagrom0408@gmail.com?subject=' + encodeURIComponent('Сообщение с сайта от ' + name) +
+    '&body=' + encodeURIComponent(text + '\n\nEmail для ответа: ' + email);
+});
+</script>
+</body>
+</html>
